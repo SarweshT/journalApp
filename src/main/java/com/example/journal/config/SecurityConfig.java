@@ -29,6 +29,9 @@ public class SecurityConfig {
                         // public endpoints
                         .requestMatchers("/public/**").permitAll()
 
+                        // weather endpoint
+                        .requestMatchers("/weather/**").permitAll()
+
                         // admin endpoints
                         .requestMatchers("/admin/**").hasRole("ADMIN")
 
